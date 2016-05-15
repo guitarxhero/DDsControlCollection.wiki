@@ -1,4 +1,4 @@
 # Controls
-[SimpleProgressBar](SimpleProgressBar)
-[SimpleClock](SimpleClock)
-[PrettyListBox](PrettyListBox)
+- [SimpleProgressBar](SimpleProgressBar)
+- [SimpleClock](SimpleClock)
+- [PrettyListBox](PrettyListBox)
