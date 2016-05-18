@@ -1,5 +1,7 @@
 Goal: A mostly-compatible `ProgressBar` with some WPF properties and extra features.
 
+![dd](https://guitarxhero.github.com/DDsControlCollection/SimpleProgressBar.png)
+
 So far:
 - ForeColor and BackColor support.
 - Padding support via `Padding`.
